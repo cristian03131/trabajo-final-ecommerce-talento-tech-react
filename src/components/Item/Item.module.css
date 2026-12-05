@@ -4,6 +4,7 @@
   border-radius: 8px;
   width: 260px;
   min-height: 480px;
+  height: 100%;
   padding: 1.25rem;
   display: flex;
   flex-direction: column;
@@ -20,7 +21,8 @@
 
 .card img {
   width: 100%;
-  height: 340px;
+  aspect-ratio: 3 / 4;
+  height: auto;
   object-fit: cover;
   border-radius: 4px;
   margin-bottom: 1rem;
@@ -66,7 +68,6 @@
   }
 
   .card img {
-    height: 280px;
     margin-bottom: 0.75rem;
   }
 
@@ -84,12 +85,14 @@
   .card {
     width: 100%;
     max-width: 340px;
-    min-height: auto;
+    min-height: 410px;
     padding: 0.9rem;
   }
 
   .card img {
-    height: 240px;
+   width: 100%; 
+   object-fit: cover;
+   height: 280px;
   }
 
   .card h3 {
@@ -103,6 +106,6 @@
 
   .card .price {
     font-size: 1.1rem;
-    margin-top: 0.75rem;
+    margin-top: auto;
   }
 }
