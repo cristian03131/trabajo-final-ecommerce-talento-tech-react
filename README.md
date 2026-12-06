@@ -7,8 +7,8 @@ Aplicación web de e-commerce enfocada en la venta de libros, desarrollada en **
 ## Características principales
 
 - **Catálogo y filtrado:** visualización de libros disponibles y filtrado por categoría.
-- **Vista de detalle (`ItemDetail` / `ItemDetailContainer`):** información completa del libro (título, autor, editorial, año, categoría, descripción y precio) con soporte para imágenes externas (ImgBB) y rutas relativas adaptadas a `BASE_URL`.
-- **Carrito de compras (`CartContext` / `CartItem`):** agregar y eliminar libros, visualizar el subtotal/total y mantener una resolución de imágenes compatible con el despliegue en subrutas como GitHub Pages.
+- **Vista de detalle (`ItemDetail` / `ItemDetailContainer`):** información completa del libro (título, autor, editorial, año, categoría, descripción y precio) con soporte para imágenes externas (ImgBB) y rutas locales.
+- **Carrito de compras (`CartContext` / `CartItem`):** agregar y eliminar libros, visualizar el subtotal/total, vaciar el carrito y finalizar la compra con diseño responsive.
 - **Panel de administración y alta de libros (`ProductFormContainer` / `ProductFormUI`):** validación de formulario, prevención de duplicados por nombre y autor, subida de portada a ImgBB y creación/edición/eliminación de productos en Firestore.
 
 ## Tecnologías utilizadas
@@ -16,7 +16,7 @@ Aplicación web de e-commerce enfocada en la venta de libros, desarrollada en **
 - **Frontend:** React, Vite, React Router DOM
 - **Estilos:** CSS Modules y hojas de estilo modulares
 - **Backend / Servicios:** Firebase Firestore (`productsService.js`), ImgBB API (`uploadImage.js`)
-- **Control de versiones y despliegue:** Git, GitHub y GitHub Pages
+- **Control de versiones y despliegue:** Git, GitHub y Vercel
 
 ## Estructura del proyecto (referencial)
 
@@ -38,26 +38,24 @@ Para probar las funciones de gestión y alta de libros sin necesidad de registra
 ## Instalación y ejecución en local
 
 1. Clonar el repositorio:
-   ```bash
    git clone https://github.com/cristian03131/trabajo-final-ecommerce-talento-tech-react.git
-   ```
+
 2. Entrar a la carpeta del proyecto:
-   ```bash
    cd trabajo-final-ecommerce-talento-tech-react
-   ```
+
 3. Instalar dependencias:
-   ```bash
    npm install
-   ```
+
 4. Configurar las credenciales de Firebase y variables de entorno según corresponda.
+
 5. Levantar el servidor de desarrollo:
-   ```bash
    npm run dev
-   ```
 
 ## Despliegue
 
-El proyecto está configurado para desplegarse en **GitHub Pages** teniendo en cuenta `base` en `vite.config.js` y el enrutamiento correspondiente para evitar problemas de rutas al recargar o navegar en subdirectorios.
+El proyecto está desplegado en **Vercel**:
+
+- **Demo en vivo:** [https://trabajo-final-ecommerce-talento-tec.vercel.app/](https://trabajo-final-ecommerce-talento-tec.vercel.app/)
 
 ## Autor
 
