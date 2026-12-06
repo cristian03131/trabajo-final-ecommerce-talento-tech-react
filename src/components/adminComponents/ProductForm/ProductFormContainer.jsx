@@ -84,15 +84,22 @@ export const ProductFormContainer = () => {
         image: imageUrl,
       };
 
-      // alta
+    // alta
       const id = await createProduct(productData);
+      const createdBookName = productData.name;
 
       // vaciar formulario
       setProduct(INITIAL_PRODUCT);
       setFile(null);
 
       // navegar a la pagina de exito
-      navigate(`/admin/products/success/${id}`, { replace: true });
+      navigate(`/admin/products/success/${id}`, {
+        replace: true,
+        state: {
+          mode: "create",
+          productName: createdBookName,
+        },
+      });
     } catch (error) {
       setErrors({ general: error.message });
     } finally {
